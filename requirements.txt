@@ -1,0 +1,13 @@
+pandas
+requests
+beautifulsoup4
+geopy
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+shapely
+contextily
+geopandas
+pillow
